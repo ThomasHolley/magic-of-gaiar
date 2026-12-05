@@ -1,6 +1,6 @@
 {
   "parent": "item/handheld",
   "textures": {
-    "layer0": "magic-of-gaiar:item/firebomb_scepter"
+    "layer0": "magic-of-gaiar:item/fire_scepter"
   }
 }
