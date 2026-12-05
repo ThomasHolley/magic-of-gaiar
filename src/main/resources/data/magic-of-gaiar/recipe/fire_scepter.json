@@ -6,11 +6,11 @@
     "S"
   ],
   "key": {
-    "F": "minecraft:fire_charge",
+    "F": "minecraft:blaze_powder",
     "S": "minecraft:stick"
   },
   "result": {
-    "id": "magic-of-gaiar:firebomb_scepter",
+    "id": "magic-of-gaiar:fire_scepter",
     "count": 1
   }
 }

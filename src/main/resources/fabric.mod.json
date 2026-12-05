@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "magic-of-gaiar",
+	"version": "${version}",
+	"name": "Magic of Gaiar",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/magic-of-gaiar/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.gaiaryde.magicofgaiar.MagicOfGaiar"
+		],
+		"client": [
+			"com.gaiaryde.magicofgaiar.client.MagicOfGaiarClient"
+		]
+	},
+	"mixins": [
+		"magic-of-gaiar.mixins.json",
+		{
+			"config": "magic-of-gaiar.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
