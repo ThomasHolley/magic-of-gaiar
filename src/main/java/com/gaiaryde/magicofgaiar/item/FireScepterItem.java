@@ -1,18 +1,18 @@
 package com.gaiaryde.magicofgaiar.item;
 
 import net.minecraft.server.level.ServerLevel;
-import net.minecraft.world.entity.projectile.hurtingprojectile.LargeFireball;
-import net.minecraft.world.entity.player.Player;
-import net.minecraft.world.item.Item;
-import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.projectile.hurtingprojectile.SmallFireball;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.phys.Vec3;
 
-public class FireBombScepterItem extends Item {
+public class FireScepterItem extends Item {
 
-    public FireBombScepterItem(Item.Properties properties) {
+    public FireScepterItem(Properties properties) {
         super(properties);
     }
 
@@ -26,12 +26,7 @@ public class FireBombScepterItem extends Item {
             Vec3 look = player.getLookAngle();
             Vec3 pos = player.getEyePosition();
 
-            LargeFireball  fireball = new LargeFireball (
-                    serverLevel,
-                    player,
-                    look,
-                    1
-            );
+            SmallFireball  fireball = new SmallFireball (world, player, look);
 
             fireball.setPos(
                     pos.x + look.x * 1.5,
@@ -41,7 +36,7 @@ public class FireBombScepterItem extends Item {
 
             serverLevel.addFreshEntity(fireball);
 
-            player.getCooldowns().addCooldown(stack, 20);
+            player.getCooldowns().addCooldown(stack, 5);
         }
 
         return InteractionResult.SUCCESS;

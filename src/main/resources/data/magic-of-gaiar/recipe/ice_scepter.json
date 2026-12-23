@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "S",
+    "B",
+    "B"
+  ],
+  "key": {
+    "S": "minecraft:snowball",
+    "B": "minecraft:stick"
+  },
+  "result": {
+    "id": "magic-of-gaiar:ice_scepter",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "T",
+    "S",
+    "S"
+  ],
+  "key": {
+    "T": "minecraft:lightning_rod",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "magic-of-gaiar:lightning_scepter",
+    "count": 1
+  }
+}
